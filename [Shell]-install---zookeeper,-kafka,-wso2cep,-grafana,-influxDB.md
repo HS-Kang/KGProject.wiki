@@ -38,6 +38,19 @@ step3 : kafka install
 
 > 2. check zookeeper (embedded zookeeper의 경우 zookeeper.properties 수정)
 
+>> zookeeper.properties(주요설정) : dataDir, clientPort, maxClientCnxns, initLimit, syncLimit, server.{id}
+
+>> server.properties(kafka, 주요설정) : broker.id, listeners, log.dirs, zookeeper.connect, zookeeper.connection.timeout.ms, log.retention.hours. log.retention.bytes, message.max.bytes, replica.fetch.max.bytes, auto.create.topics.enable, num.partitions, default.replacation.factor, delete.topic.enable
+
+> 3. Start/Stop Kafka(zkp in kafka)
+
+>> zkp start : nohub ./zookeeper-server-start.sh ./config/zookeeper.properties &
+
+>> zkp stop : ./zookeeper-server-stop.sh
+
+>> kafka start : nohup ./ kafka-server-start.sh ./config/server.properties & 
+
+>> kafak stop : ./kafka-server-stop.sh
 
 2) wso2cep
 
