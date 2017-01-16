@@ -28,6 +28,7 @@ step3 : kafka install
 >> kafka_scalaverstion-kafkaversion.taz : kafka_2.10-0.9.0.1.tgz / kafka_2.10-0.10.1.1.tgz
 >> wget https://www.apache.org/dyn/closer.cgi?path=/kafka/0.9.0.1/kafka_2.10-0.9.0.1.tgz
 `
+http://www.joinc.co.kr/w/man/1/wget
 -o, --output-file=FILE (message를 지정한 file에 남김)
 -a, --append-output=FILE (message를 지정한 file에 addpend 형태로 남김) 
 `
